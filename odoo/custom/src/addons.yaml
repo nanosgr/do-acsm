@@ -22,3 +22,4 @@ sale-workflow:
 timesheet:
   - hr_timesheet_begin_end
   - sale_timesheet_invoice_link
+smartops-odoo-flight: -'*'
